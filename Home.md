@@ -1,1 +1,3 @@
-Welcome to the veterinaria wiki!
+Tecnologias:
+MySQL MariaDB
+DB utilizada : nombre Aquamovil 
